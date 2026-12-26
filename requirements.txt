@@ -1,0 +1,7 @@
+torch
+torchvision
+numpy
+scipy
+opencv-python-headless
+ortools>=9.8
+pytest
